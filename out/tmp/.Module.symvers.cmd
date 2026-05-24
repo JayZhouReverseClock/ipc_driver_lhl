@@ -1,0 +1,1 @@
+cmd_/media/lixiang/worospace/code/IPC_Driver/Module.symvers := sed 's/\.ko$$/\.o/' /media/lixiang/worospace/code/IPC_Driver/modules.order | scripts/mod/modpost -m -a  -o /media/lixiang/worospace/code/IPC_Driver/Module.symvers -e -i Module.symvers   -T -

@@ -1,0 +1,1 @@
+cmd_/media/lixiang/worospace/code/IPC_Driver/lhl_ipc.ko := ld -r  -m elf_x86_64 -z noexecstack   --build-id=sha1  -T scripts/module.lds -o /media/lixiang/worospace/code/IPC_Driver/lhl_ipc.ko /media/lixiang/worospace/code/IPC_Driver/lhl_ipc.o /media/lixiang/worospace/code/IPC_Driver/lhl_ipc.mod.o;  true
